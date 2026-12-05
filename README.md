@@ -2,7 +2,7 @@
 
 **Data analyst | I build the pipeline, not just the dashboard**
 
-I work the whole path: getting data out of the source, cleaning and modelling it, then building the report that answers the question. Based in Egypt, open to data analyst roles in Cairo.
+I work the whole path: getting data out of the source, cleaning and modelling it, then building the report that answers the question.
 
 ## Projects
 
